@@ -1,0 +1,1158 @@
+[29-Mar-2026 08:54:32 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[29-Mar-2026 08:59:34 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[29-Mar-2026 09:04:33 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[29-Mar-2026 09:06:39 UTC] PHP Fatal error:  Uncaught TypeError: method_exists(): Argument #1 ($object_or_class) must be of type object|string, array given in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php:39
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php(39): method_exists()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra->task()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#6 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#7 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php on line 39
+[29-Mar-2026 09:09:39 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[29-Mar-2026 09:10:58 UTC] PHP Fatal error:  Uncaught TypeError: method_exists(): Argument #1 ($object_or_class) must be of type object|string, array given in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php:39
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php(39): method_exists()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra->task()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#6 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#7 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php on line 39
+[29-Mar-2026 09:16:27 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[29-Mar-2026 09:19:41 UTC] PHP Fatal error:  Uncaught TypeError: method_exists(): Argument #1 ($object_or_class) must be of type object|string, array given in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php:39
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php(39): method_exists()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra->task()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#6 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#7 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php on line 39
+[29-Mar-2026 09:21:01 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[29-Mar-2026 09:22:05 UTC] PHP Fatal error:  Uncaught TypeError: method_exists(): Argument #1 ($object_or_class) must be of type object|string, array given in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php:39
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php(39): method_exists()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra->task()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#6 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#7 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php on line 39
+[29-Mar-2026 09:24:40 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[29-Mar-2026 09:29:26 UTC] PHP Fatal error:  Uncaught TypeError: method_exists(): Argument #1 ($object_or_class) must be of type object|string, array given in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php:39
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php(39): method_exists()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra->task()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#6 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#7 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php on line 39
+[29-Mar-2026 09:30:37 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[29-Mar-2026 09:33:25 UTC] PHP Fatal error:  Uncaught TypeError: method_exists(): Argument #1 ($object_or_class) must be of type object|string, array given in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php:39
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php(39): method_exists()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra->task()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#6 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#7 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php on line 39
+[29-Mar-2026 09:37:33 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[29-Mar-2026 09:42:02 UTC] PHP Fatal error:  Uncaught TypeError: method_exists(): Argument #1 ($object_or_class) must be of type object|string, array given in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php:39
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php(39): method_exists()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra->task()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#6 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#7 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php on line 39
+[29-Mar-2026 09:44:23 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[29-Mar-2026 10:04:41 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[29-Mar-2026 10:12:29 UTC] PHP Fatal error:  Uncaught TypeError: method_exists(): Argument #1 ($object_or_class) must be of type object|string, array given in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php:39
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php(39): method_exists()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra->task()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#6 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#7 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php on line 39
+[29-Mar-2026 11:01:20 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[29-Mar-2026 11:10:29 UTC] PHP Fatal error:  Uncaught TypeError: method_exists(): Argument #1 ($object_or_class) must be of type object|string, array given in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php:39
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php(39): method_exists()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra->task()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#6 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#7 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php on line 39
+[29-Mar-2026 11:43:04 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[29-Mar-2026 12:08:14 UTC] PHP Fatal error:  Uncaught TypeError: method_exists(): Argument #1 ($object_or_class) must be of type object|string, array given in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php:39
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php(39): method_exists()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra->task()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#6 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#7 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php on line 39
+[29-Mar-2026 12:20:54 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[29-Mar-2026 12:27:13 UTC] PHP Fatal error:  Uncaught TypeError: method_exists(): Argument #1 ($object_or_class) must be of type object|string, array given in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php:39
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php(39): method_exists()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra->task()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#6 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#7 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php on line 39
+[29-Mar-2026 13:41:22 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[29-Mar-2026 15:04:59 UTC] PHP Fatal error:  Uncaught TypeError: method_exists(): Argument #1 ($object_or_class) must be of type object|string, array given in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php:39
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php(39): method_exists()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra->task()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#6 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#7 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php on line 39
+[29-Mar-2026 16:15:42 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[29-Mar-2026 16:26:52 UTC] PHP Fatal error:  Uncaught TypeError: method_exists(): Argument #1 ($object_or_class) must be of type object|string, array given in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php:39
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php(39): method_exists()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra->task()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#6 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#7 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php on line 39
+[29-Mar-2026 16:37:14 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[29-Mar-2026 16:38:35 UTC] PHP Fatal error:  Uncaught TypeError: method_exists(): Argument #1 ($object_or_class) must be of type object|string, array given in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php:39
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php(39): method_exists()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra->task()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#6 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#7 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php on line 39
+[29-Mar-2026 16:43:37 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[29-Mar-2026 16:45:30 UTC] PHP Fatal error:  Uncaught TypeError: method_exists(): Argument #1 ($object_or_class) must be of type object|string, array given in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php:39
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php(39): method_exists()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra->task()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#6 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#7 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php on line 39
+[29-Mar-2026 17:04:47 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[29-Mar-2026 18:45:38 UTC] PHP Fatal error:  Uncaught TypeError: method_exists(): Argument #1 ($object_or_class) must be of type object|string, array given in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php:39
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php(39): method_exists()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra->task()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#6 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#7 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php on line 39
+[29-Mar-2026 18:50:55 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[30-Mar-2026 01:18:34 UTC] PHP Fatal error:  Uncaught TypeError: method_exists(): Argument #1 ($object_or_class) must be of type object|string, array given in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php:39
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php(39): method_exists()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra->task()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#6 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#7 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php on line 39
+[30-Mar-2026 01:45:10 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[30-Mar-2026 02:37:41 UTC] PHP Fatal error:  Uncaught TypeError: method_exists(): Argument #1 ($object_or_class) must be of type object|string, array given in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php:39
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php(39): method_exists()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra->task()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#6 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#7 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php on line 39
+[30-Mar-2026 03:24:10 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[30-Mar-2026 03:36:29 UTC] PHP Fatal error:  Uncaught TypeError: method_exists(): Argument #1 ($object_or_class) must be of type object|string, array given in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php:39
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php(39): method_exists()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra->task()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#6 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#7 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php on line 39
+[30-Mar-2026 05:36:05 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[30-Mar-2026 05:42:04 UTC] PHP Fatal error:  Uncaught TypeError: method_exists(): Argument #1 ($object_or_class) must be of type object|string, array given in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php:39
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php(39): method_exists()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra->task()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#6 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#7 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php on line 39
+[30-Mar-2026 05:47:27 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[30-Mar-2026 05:48:27 UTC] PHP Fatal error:  Uncaught TypeError: method_exists(): Argument #1 ($object_or_class) must be of type object|string, array given in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php:39
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php(39): method_exists()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra->task()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#6 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#7 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php on line 39
+[30-Mar-2026 05:49:28 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[30-Mar-2026 05:50:47 UTC] PHP Fatal error:  Uncaught TypeError: method_exists(): Argument #1 ($object_or_class) must be of type object|string, array given in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php:39
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php(39): method_exists()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra->task()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#6 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#7 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php on line 39
+[30-Mar-2026 06:20:22 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[30-Mar-2026 07:33:54 UTC] PHP Fatal error:  Uncaught TypeError: method_exists(): Argument #1 ($object_or_class) must be of type object|string, array given in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php:39
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php(39): method_exists()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra->task()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#6 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#7 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php on line 39
+[30-Mar-2026 09:11:22 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[30-Mar-2026 09:24:19 UTC] PHP Fatal error:  Uncaught TypeError: method_exists(): Argument #1 ($object_or_class) must be of type object|string, array given in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php:39
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php(39): method_exists()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra->task()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#6 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#7 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php on line 39
+[30-Mar-2026 09:29:54 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[30-Mar-2026 10:11:29 UTC] PHP Fatal error:  Uncaught TypeError: method_exists(): Argument #1 ($object_or_class) must be of type object|string, array given in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php:39
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php(39): method_exists()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra->task()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#6 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#7 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php on line 39
+[30-Mar-2026 10:12:30 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[30-Mar-2026 10:14:28 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[30-Mar-2026 10:15:46 UTC] PHP Fatal error:  Uncaught TypeError: method_exists(): Argument #1 ($object_or_class) must be of type object|string, array given in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php:39
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php(39): method_exists()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra->task()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#6 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#7 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php on line 39
+[30-Mar-2026 10:19:29 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[30-Mar-2026 10:20:47 UTC] PHP Fatal error:  Uncaught TypeError: method_exists(): Argument #1 ($object_or_class) must be of type object|string, array given in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php:39
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php(39): method_exists()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra->task()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#6 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#7 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php on line 39
+[30-Mar-2026 10:24:29 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[30-Mar-2026 10:25:47 UTC] PHP Fatal error:  Uncaught TypeError: method_exists(): Argument #1 ($object_or_class) must be of type object|string, array given in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php:39
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php(39): method_exists()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra->task()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#6 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#7 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php on line 39
+[30-Mar-2026 10:29:29 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[30-Mar-2026 10:36:09 UTC] PHP Fatal error:  Uncaught TypeError: method_exists(): Argument #1 ($object_or_class) must be of type object|string, array given in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php:39
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php(39): method_exists()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra->task()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#6 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#7 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php on line 39
+[30-Mar-2026 10:41:10 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[30-Mar-2026 11:06:51 UTC] PHP Fatal error:  Uncaught TypeError: method_exists(): Argument #1 ($object_or_class) must be of type object|string, array given in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php:39
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php(39): method_exists()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra->task()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#6 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#7 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php on line 39
+[30-Mar-2026 11:07:53 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[30-Mar-2026 11:10:20 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[30-Mar-2026 11:11:20 UTC] PHP Fatal error:  Uncaught TypeError: method_exists(): Argument #1 ($object_or_class) must be of type object|string, array given in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php:39
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php(39): method_exists()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra->task()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#6 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#7 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php on line 39
+[30-Mar-2026 11:52:36 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[30-Mar-2026 11:55:24 UTC] PHP Fatal error:  Uncaught TypeError: method_exists(): Argument #1 ($object_or_class) must be of type object|string, array given in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php:39
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php(39): method_exists()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra->task()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#6 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#7 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php on line 39
+[30-Mar-2026 12:08:42 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[30-Mar-2026 12:23:49 UTC] PHP Fatal error:  Uncaught TypeError: method_exists(): Argument #1 ($object_or_class) must be of type object|string, array given in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php:39
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php(39): method_exists()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra->task()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#6 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#7 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php on line 39
+[30-Mar-2026 12:24:50 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[30-Mar-2026 12:25:51 UTC] PHP Fatal error:  Uncaught TypeError: method_exists(): Argument #1 ($object_or_class) must be of type object|string, array given in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php:39
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php(39): method_exists()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra->task()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#6 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#7 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php on line 39
+[30-Mar-2026 12:31:03 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[30-Mar-2026 13:02:27 UTC] PHP Fatal error:  Uncaught TypeError: method_exists(): Argument #1 ($object_or_class) must be of type object|string, array given in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php:39
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php(39): method_exists()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra->task()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#6 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#7 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php on line 39
+[30-Mar-2026 13:20:07 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[30-Mar-2026 13:27:52 UTC] PHP Fatal error:  Uncaught TypeError: method_exists(): Argument #1 ($object_or_class) must be of type object|string, array given in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php:39
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php(39): method_exists()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra->task()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#6 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#7 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php on line 39
+[30-Mar-2026 13:28:53 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[30-Mar-2026 13:31:16 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[30-Mar-2026 13:54:45 UTC] PHP Fatal error:  Uncaught TypeError: method_exists(): Argument #1 ($object_or_class) must be of type object|string, array given in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php:39
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php(39): method_exists()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra->task()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#6 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#7 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php on line 39
+[30-Mar-2026 13:56:42 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[30-Mar-2026 13:58:49 UTC] PHP Fatal error:  Uncaught TypeError: method_exists(): Argument #1 ($object_or_class) must be of type object|string, array given in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php:39
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php(39): method_exists()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra->task()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#6 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#7 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php on line 39
+[30-Mar-2026 13:59:50 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[30-Mar-2026 14:00:50 UTC] PHP Fatal error:  Uncaught TypeError: method_exists(): Argument #1 ($object_or_class) must be of type object|string, array given in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php:39
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php(39): method_exists()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra->task()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#6 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#7 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php on line 39
+[30-Mar-2026 14:17:37 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[30-Mar-2026 14:42:54 UTC] PHP Fatal error:  Uncaught TypeError: method_exists(): Argument #1 ($object_or_class) must be of type object|string, array given in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php:39
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php(39): method_exists()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra->task()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#6 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#7 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php on line 39
+[30-Mar-2026 14:43:54 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[30-Mar-2026 14:49:16 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[30-Mar-2026 14:50:17 UTC] PHP Fatal error:  Uncaught TypeError: method_exists(): Argument #1 ($object_or_class) must be of type object|string, array given in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php:39
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php(39): method_exists()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra->task()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#6 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#7 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php on line 39
+[30-Mar-2026 15:00:28 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[30-Mar-2026 15:47:43 UTC] PHP Fatal error:  Uncaught TypeError: method_exists(): Argument #1 ($object_or_class) must be of type object|string, array given in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php:39
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php(39): method_exists()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra->task()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#6 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#7 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php on line 39
+[30-Mar-2026 16:04:33 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[30-Mar-2026 17:06:25 UTC] PHP Fatal error:  Uncaught TypeError: method_exists(): Argument #1 ($object_or_class) must be of type object|string, array given in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php:39
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php(39): method_exists()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra->task()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#6 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#7 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php on line 39
+[30-Mar-2026 17:08:41 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[30-Mar-2026 19:13:03 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[30-Mar-2026 19:48:05 UTC] PHP Fatal error:  Uncaught TypeError: method_exists(): Argument #1 ($object_or_class) must be of type object|string, array given in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php:39
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php(39): method_exists()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra->task()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#6 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#7 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php on line 39
+[30-Mar-2026 22:36:54 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[30-Mar-2026 22:48:54 UTC] PHP Fatal error:  Uncaught TypeError: method_exists(): Argument #1 ($object_or_class) must be of type object|string, array given in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php:39
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php(39): method_exists()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra->task()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#6 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#7 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php on line 39
+[31-Mar-2026 00:05:01 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[31-Mar-2026 00:20:11 UTC] PHP Fatal error:  Uncaught TypeError: method_exists(): Argument #1 ($object_or_class) must be of type object|string, array given in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php:39
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php(39): method_exists()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra->task()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#6 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#7 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php on line 39
+[31-Mar-2026 00:26:18 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[31-Mar-2026 00:35:13 UTC] PHP Fatal error:  Uncaught TypeError: method_exists(): Argument #1 ($object_or_class) must be of type object|string, array given in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php:39
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php(39): method_exists()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra->task()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#6 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#7 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php on line 39
+[31-Mar-2026 00:36:17 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[31-Mar-2026 00:44:54 UTC] PHP Fatal error:  Uncaught TypeError: method_exists(): Argument #1 ($object_or_class) must be of type object|string, array given in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php:39
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php(39): method_exists()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra->task()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#6 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#7 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php on line 39
+[31-Mar-2026 03:05:48 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[31-Mar-2026 03:07:48 UTC] PHP Fatal error:  Uncaught TypeError: method_exists(): Argument #1 ($object_or_class) must be of type object|string, array given in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php:39
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php(39): method_exists()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra->task()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(468): WP_Background_Process->handle()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->handle_cron_healthcheck()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#6 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#7 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php on line 39
+[31-Mar-2026 03:08:51 UTC] Cron reschedule event error for hook: action_scheduler_run_queue, Error code: invalid_schedule, Error message: Event schedule does not exist., Data: {"schedule":"every_minute","args":["WP Cron"],"interval":60}
+[31-Mar-2026 03:09:29 UTC] Cron reschedule event error for hook: wp_astra_site_importer_cron, Error code: invalid_schedule, Error message: Event schedule does not exist., Data: {"schedule":"wp_astra_site_importer_cron_interval","args":[],"interval":300}
+[31-Mar-2026 03:10:49 UTC] Cron reschedule event error for hook: wp_image_process_cron, Error code: invalid_schedule, Error message: Event schedule does not exist., Data: {"schedule":"wp_image_process_cron_interval","args":[],"interval":300}
+[17-Apr-2026 03:51:38 UTC] PHP Warning:  Attempt to read property "post_type" on null in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/sastra-essential-addons-for-elementor/inc/header-footer-helper/lib/target-rule/class-tmpcoder-target-rules-fields.php on line 1540
+[17-Apr-2026 03:51:38 UTC] PHP Warning:  Attempt to read property "ID" on null in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/sastra-essential-addons-for-elementor/inc/header-footer-helper/lib/target-rule/class-tmpcoder-target-rules-fields.php on line 1541
+[17-Apr-2026 17:05:59 UTC] PHP Warning:  Attempt to read property "post_type" on null in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/sastra-essential-addons-for-elementor/inc/header-footer-helper/lib/target-rule/class-tmpcoder-target-rules-fields.php on line 1540
+[17-Apr-2026 17:05:59 UTC] PHP Warning:  Attempt to read property "ID" on null in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/sastra-essential-addons-for-elementor/inc/header-footer-helper/lib/target-rule/class-tmpcoder-target-rules-fields.php on line 1541
+[03-May-2026 16:09:24 UTC] WordPress database error Table 'i10741829_tcwt1.itao_rank_math_analytics_objects' doesn't exist for query SELECT COUNT(object_id) AS count,
+				CASE
+					WHEN seo_score BETWEEN 81 AND 100 THEN 'good'
+					WHEN seo_score BETWEEN 51 AND 80 THEN 'ok'
+					WHEN seo_score BETWEEN 1 AND 50 THEN 'bad'
+					WHEN seo_score = 0 THEN 'noData'
+					ELSE 'none'
+				END AS type
+			FROM itao_rank_math_analytics_objects
+			WHERE is_indexable = 1
+			
+			GROUP BY type made by require('wp-blog-header.php'), wp, WP->main, WP->parse_request, do_action_ref_array('parse_request'), WP_Hook->do_action, WP_Hook->apply_filters, rest_api_loaded, WP_REST_Server->serve_request, WP_REST_Server->dispatch, WP_REST_Server->respond_to_request, RankMath\Analytics\Rest->get_dashboard, RankMath\Analytics\Summary->get_optimization_summary, RankMath\Helpers\DB::get_results, RankMath\Admin\Database\Query_Builder->get_results, RankMath\Admin\Database\Query_Builder->run
+[03-May-2026 16:09:24 UTC] WordPress database error Table 'i10741829_tcwt1.itao_rank_math_analytics_objects' doesn't exist for query SELECT COUNT(object_id) AS total, SUM(seo_score) AS score FROM itao_rank_math_analytics_objects WHERE is_indexable = 1 made by require('wp-blog-header.php'), wp, WP->main, WP->parse_request, do_action_ref_array('parse_request'), WP_Hook->do_action, WP_Hook->apply_filters, rest_api_loaded, WP_REST_Server->serve_request, WP_REST_Server->dispatch, WP_REST_Server->respond_to_request, RankMath\Analytics\Rest->get_dashboard, RankMath\Analytics\Summary->get_optimization_summary, RankMath\Admin\Database\Query_Builder->one, RankMath\Admin\Database\Query_Builder->get_row, RankMath\Admin\Database\Query_Builder->run
+[03-May-2026 16:09:57 UTC] WordPress database error Table 'i10741829_tcwt1.itao_rank_math_analytics_objects' doesn't exist for query SELECT COUNT(object_id) AS count,
+				CASE
+					WHEN seo_score BETWEEN 81 AND 100 THEN 'good'
+					WHEN seo_score BETWEEN 51 AND 80 THEN 'ok'
+					WHEN seo_score BETWEEN 1 AND 50 THEN 'bad'
+					WHEN seo_score = 0 THEN 'noData'
+					ELSE 'none'
+				END AS type
+			FROM itao_rank_math_analytics_objects
+			WHERE is_indexable = 1
+			
+			GROUP BY type made by require('wp-blog-header.php'), wp, WP->main, WP->parse_request, do_action_ref_array('parse_request'), WP_Hook->do_action, WP_Hook->apply_filters, rest_api_loaded, WP_REST_Server->serve_request, WP_REST_Server->dispatch, WP_REST_Server->respond_to_request, RankMath\Analytics\Rest->get_analytics_summary, RankMath\Analytics\Summary->get_optimization_summary, RankMath\Helpers\DB::get_results, RankMath\Admin\Database\Query_Builder->get_results, RankMath\Admin\Database\Query_Builder->run
+[03-May-2026 16:09:57 UTC] WordPress database error Table 'i10741829_tcwt1.itao_rank_math_analytics_objects' doesn't exist for query SELECT COUNT(object_id) AS total, SUM(seo_score) AS score FROM itao_rank_math_analytics_objects WHERE is_indexable = 1 made by require('wp-blog-header.php'), wp, WP->main, WP->parse_request, do_action_ref_array('parse_request'), WP_Hook->do_action, WP_Hook->apply_filters, rest_api_loaded, WP_REST_Server->serve_request, WP_REST_Server->dispatch, WP_REST_Server->respond_to_request, RankMath\Analytics\Rest->get_analytics_summary, RankMath\Analytics\Summary->get_optimization_summary, RankMath\Admin\Database\Query_Builder->one, RankMath\Admin\Database\Query_Builder->get_row, RankMath\Admin\Database\Query_Builder->run
+[17-May-2026 02:23:50 UTC] [Site Mailer]: error in SiteMailer\Modules\Logs\Components\Log_Pull::pull_logs(): Cannot get logs response from mail service
+[19-May-2026 02:28:50 UTC] [Site Mailer]: error in SiteMailer\Modules\Logs\Components\Log_Pull::pull_logs(): Cannot get logs response from mail service
+[09-Jul-2026 02:42:44 UTC] [site-mailer]: error in ElementorOne\Connect\Classes\Service->request(): cURL error 28: Operation timed out after 30002 milliseconds with 0 bytes received
+[09-Jul-2026 02:42:44 UTC] PHP Fatal error:  Uncaught ElementorOne\Connect\Exceptions\ServiceException: cURL error 28: Operation timed out after 30002 milliseconds with 0 bytes received in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/site-mailer/vendor/elementor/wp-one-package/src/Connect/Classes/Service.php:257
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/site-mailer/vendor/elementor/wp-one-package/src/Connect/Classes/Service.php(218): ElementorOne\Connect\Classes\Service->request()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/site-mailer/vendor/elementor/wp-one-package/src/Connect/Classes/Service.php(282): ElementorOne\Connect\Classes\Service->get_token()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/site-mailer/classes/services/client.php(185): ElementorOne\Connect\Classes\Service->renew_access_token()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/site-mailer/classes/services/client.php(93): SiteMailer\Classes\Services\Client->request()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/site-mailer/modules/logs/components/log-pull.php(73): SiteMailer\Classes\Services\Client->make_request()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): SiteMailer\Modules\Logs\Components\Log_Pull::pull_logs()
+#6 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#7 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(570): WP_Hook->do_action()
+#8 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-cron.php(191): do_action_ref_array()
+#9 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/site-mailer/vendor/elementor/wp-one-package/src/Connect/Classes/Service.php on line 257

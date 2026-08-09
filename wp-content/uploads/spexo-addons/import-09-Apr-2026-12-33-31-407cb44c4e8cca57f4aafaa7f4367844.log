@@ -1,0 +1,139 @@
+
+Importing from XML https://themes.templatescoder.com/sastra-addon/wp-content/uploads/tmpcoder-templates-kit/demo-01/demo-01-18-04-2025-11-36am.xml
+{"file":"\/home\/i5nvlg7tyixs\/public_html\/cssofttech.in\/wp-content\/uploads\/2026\/04\/demo-01-18-04-2025-11-36am.xml","url":"https:\/\/cssofttech.in\/wp-content\/uploads\/2026\/04\/demo-01-18-04-2025-11-36am.xml","type":"text\/xml"}
+{"post_title":"demo-01-18-04-2025-11-36am.xml","guid":"https:\/\/cssofttech.in\/wp-content\/uploads\/2026\/04\/demo-01-18-04-2025-11-36am.xml","post_mime_type":"text\/xml"}
+{"success":true,"data":{"file":"\/home\/i5nvlg7tyixs\/public_html\/cssofttech.in\/wp-content\/uploads\/2026\/04\/demo-01-18-04-2025-11-36am.xml","url":"https:\/\/cssofttech.in\/wp-content\/uploads\/2026\/04\/demo-01-18-04-2025-11-36am.xml","type":"text\/xml"}}
+2626
+Started Import Process
+# System Details: 
+Debug Mode 		: Disabled
+Operating System 	: Linux
+Software 		: Apache
+MySQL version 		: 10.6.24
+XML Reader 		: Yes
+PHP Version 		: 8.4.19
+PHP Max Input Vars 	: 1000
+PHP Max Post Size 	: 128M
+PHP Extension GD 	: Yes
+PHP Max Execution Time 	: 30
+Max Upload Size 	: 128 MB
+Memory Limit 		: Current memory limit 40M. We recommend setting memory to at least 64M.
+Timezone 		: 0
+
+-----
+
+Importing Started! - 00:34:25 UTC
+---
+
+WHY IMPORT PROCESS CAN FAIL? READ THIS - 
+https://spexoaddons.com/
+
+---
+
+Inserted - Term 9 - {"term_id":9,"name":"Business","slug":"business","term_group":0,"term_taxonomy_id":9,"taxonomy":"category","description":"","parent":0,"count":0,"filter":"raw"}
+Inserted - Term 10 - {"term_id":10,"name":"Creative","slug":"creative","term_group":0,"term_taxonomy_id":10,"taxonomy":"category","description":"","parent":0,"count":0,"filter":"raw"}
+Inserted - Term 11 - {"term_id":11,"name":"Digital","slug":"digital","term_group":0,"term_taxonomy_id":11,"taxonomy":"category","description":"","parent":0,"count":0,"filter":"raw"}
+Inserted - Term 12 - {"term_id":12,"name":"Agency","slug":"agency","term_group":0,"term_taxonomy_id":12,"taxonomy":"post_tag","description":"","parent":0,"count":0,"filter":"raw"}
+Inserted - Term 13 - {"term_id":13,"name":"Branding","slug":"branding","term_group":0,"term_taxonomy_id":13,"taxonomy":"post_tag","description":"","parent":0,"count":0,"filter":"raw"}
+Inserted - Term 14 - {"term_id":14,"name":"Business","slug":"business","term_group":0,"term_taxonomy_id":14,"taxonomy":"post_tag","description":"","parent":0,"count":0,"filter":"raw"}
+Inserted - Term 15 - {"term_id":15,"name":"Content","slug":"content","term_group":0,"term_taxonomy_id":15,"taxonomy":"post_tag","description":"","parent":0,"count":0,"filter":"raw"}
+Inserted - Term 16 - {"term_id":16,"name":"Creative","slug":"creative","term_group":0,"term_taxonomy_id":16,"taxonomy":"post_tag","description":"","parent":0,"count":0,"filter":"raw"}
+Inserted - Term 17 - {"term_id":17,"name":"Digital","slug":"digital","term_group":0,"term_taxonomy_id":17,"taxonomy":"post_tag","description":"","parent":0,"count":0,"filter":"raw"}
+Inserted - Term 18 - {"term_id":18,"name":"Finance","slug":"finance","term_group":0,"term_taxonomy_id":18,"taxonomy":"post_tag","description":"","parent":0,"count":0,"filter":"raw"}
+Inserted - Term 19 - {"term_id":19,"name":"Growth","slug":"growth","term_group":0,"term_taxonomy_id":19,"taxonomy":"post_tag","description":"","parent":0,"count":0,"filter":"raw"}
+Inserted - Term 20 - {"term_id":20,"name":"Main Menu","slug":"main-menu","term_group":0,"term_taxonomy_id":20,"taxonomy":"nav_menu","description":"","parent":0,"count":0,"filter":"raw"}
+Inserted - Term 21 - {"term_id":21,"name":"Main Menu 1","slug":"main-menu-1","term_group":0,"term_taxonomy_id":21,"taxonomy":"nav_menu","description":"","parent":0,"count":0,"filter":"raw"}
+Inserted - Term 22 - {"term_id":22,"name":"Products","slug":"products","term_group":0,"term_taxonomy_id":22,"taxonomy":"nav_menu","description":"","parent":0,"count":0,"filter":"raw"}
+Inserted - Term 23 - {"term_id":23,"name":"Services","slug":"services","term_group":0,"term_taxonomy_id":23,"taxonomy":"nav_menu","description":"","parent":0,"count":0,"filter":"raw"}
+Inserted - Post 55 - attachment - logo
+Inserted - Post 152 - attachment - favicon
+Inserted - Post 164 - attachment - banner-img
+Inserted - Post 287 - attachment - p2
+Inserted - Post 288 - attachment - p1
+Inserted - Post 582 - attachment - about-us-1
+Inserted - Post 589 - attachment - analytics
+Inserted - Post 590 - attachment - automation
+Inserted - Post 591 - attachment - clous
+Inserted - Post 592 - attachment - secure
+Inserted - Post 757 - attachment - internet
+Inserted - Post 758 - attachment - machine
+Inserted - Post 759 - attachment - vr
+Inserted - Post 760 - attachment - automatic
+Inserted - Post 872 - attachment - Team-3
+Inserted - Post 873 - attachment - Team-2
+Inserted - Post 1078 - attachment - logo6
+Inserted - Post 1079 - attachment - logo1
+Inserted - Post 1080 - attachment - logo2
+Inserted - Post 1081 - attachment - logo3
+Inserted - Post 1082 - attachment - logo4
+Inserted - Post 1083 - attachment - logo5
+Inserted - Post 1123 - attachment - logo_white
+Inserted - Post 1229 - attachment - map
+Inserted - Post 1326 - attachment - t2
+Inserted - Post 2627 - attachment - t3
+Inserted - Post 1328 - attachment - t1
+Inserted - Post 1335 - attachment - t4
+Inserted - Post 1481 - attachment - mail
+Inserted - Post 1482 - attachment - call
+Inserted - Post 1483 - attachment - loc
+Inserted - Post 1834 - attachment - blog-01
+Inserted - Post 1835 - attachment - blog-02
+Inserted - Post 1836 - attachment - blog-03
+Inserted - Post 1867 - attachment - blog-06
+Inserted - Post 1868 - attachment - blog-04
+Inserted - Post 1869 - attachment - blog-05
+Inserted - Post 2045 - attachment - 404
+Inserted - Post 2087 - attachment - home-digital-agency-about-07
+Inserted - Post 2088 - attachment - home-digital-agency-blog-08
+Inserted - Post 2628 - elementor_library - Default Kit
+Inserted - Post 2629 - nav_menu_item - Home
+Inserted - Post 473 - nav_menu_item - 
+Inserted - Post 474 - nav_menu_item - Blog
+Inserted - Post 475 - nav_menu_item - About
+Inserted - Post 476 - nav_menu_item - Contact
+Inserted - Post 1105 - nav_menu_item - About
+Inserted - Post 1106 - nav_menu_item - 
+Inserted - Post 1107 - nav_menu_item - 
+Inserted - Post 1108 - nav_menu_item - Automated Chatbot
+Inserted - Post 1109 - nav_menu_item - Data Security
+Inserted - Post 2630 - nav_menu_item - Virtual Reality
+Inserted - Post 2631 - nav_menu_item - Communication
+Inserted - Post 1112 - nav_menu_item - Support
+Inserted - Post 2089 - attachment - home-digital-agency-contact-09
+Inserted - Post 2090 - attachment - home-digital-agency-06
+Inserted - Post 2092 - attachment - home-digital-agency-about-07
+Inserted - Post 2093 - attachment - home-digital-agency-blog-08
+Inserted - Post 2094 - attachment - home-digital-agency-contact-09
+Inserted - Post 2095 - attachment - home-digital-agency-06
+Inserted - Post 2632 - page - Home
+Inserted - Post 938 - post - Transform Your Business Landscape with Our Innovative Solutions
+Inserted - Post 985 - post - Outshine Your Competitors Unleashing Proven Digital Excellence
+Inserted - Post 987 - post - Simplify Your Digital Marketing Entrust Your Strategy to Our Expert Team
+Inserted - Post 1095 - page - About Us
+Inserted - Post 1097 - page - Contact Us
+Inserted - Post 1099 - page - Blog
+Inserted - Post 1101 - page - Privacy Policy
+Inserted - Post 1103 - page - Terms &#038; Conditions
+Inserted - Post 2633 - nav_menu_item - FAQ&#8217;s
+Inserted - Post 1114 - nav_menu_item - 
+Inserted - Post 1115 - nav_menu_item - 
+Inserted - Post 1116 - nav_menu_item - 
+Inserted - Post 1117 - nav_menu_item - Our Team
+Inserted - Post 2634 - nav_menu_item - 
+Inserted - Post 2635 - nav_menu_item - Services
+Inserted - Post 1120 - nav_menu_item - Features
+Inserted - Post 1121 - nav_menu_item - Our Pricing
+Inserted - Post 1122 - nav_menu_item - Latest News
+Inserted - Post 1866 - post - Transformative Business Innovation with Our Cutting-Edge Solutions
+Inserted - Post 13 - theme-advanced-hook - Custom Header
+Inserted - Post 1093 - theme-advanced-hook - Custom Footer
+Inserted - Post 1386 - wpcf7_contact_form - Contact form 1
+Inserted - Post 1584 - theme-advanced-hook - Single Post Layout
+Inserted - Post 1843 - theme-advanced-hook - Site Archive Layout
+Inserted - Post 1858 - theme-advanced-hook - Search Results
+Inserted - Post 1872 - post - Satisfied Conveying Contented he Gentleman Expressing Contentment
+Inserted - Post 1874 - post - Seamless Connection and Collaboration Made Effortless and interactions
+Inserted - Post 1969 - theme-advanced-hook - 404 Page
+{"file":"\/home\/i5nvlg7tyixs\/public_html\/cssofttech.in\/wp-content\/uploads\/2026\/04\/demo-01-2025-04-18-11-36am.json","url":"https:\/\/cssofttech.in\/wp-content\/uploads\/2026\/04\/demo-01-2025-04-18-11-36am.json","type":"application\/json"}
+{"file":"\/home\/i5nvlg7tyixs\/public_html\/cssofttech.in\/wp-content\/uploads\/2026\/04\/demo-01-18-04-2025-11-36am.zip","url":"https:\/\/cssofttech.in\/wp-content\/uploads\/2026\/04\/demo-01-18-04-2025-11-36am.zip","type":"application\/zip"}
+Imported - Site Options {"0":{"name":"","title":null,"description":null,"author":"spexoadmin","version":"2.0","elementor_version":"3.28.3","created":"2025-04-18 11:36:43","thumbnail":false,"site":"https:\/\/themes.templatescoder.com\/sastra-addon\/demo-01","site-settings":["global-colors","global-typography","theme-style-typography","theme-style-buttons","theme-style-images","theme-style-form-fields","settings-background","settings-layout","settings-lightbox","settings-page-transitions","settings-custom-css"],"plugins":[{"name":"Contact+Form+7","plugin":"contact-form-7\/wp-contact-form-7","pluginUri":"https:\/\/contactform7.com\/","version":"6.0.4"},{"name":"Redux+Framework","plugin":"redux-framework\/redux-framework","pluginUri":"https:\/\/wordpress.org\/plugins\/redux-framework","version":"4.5.7"}],"taxonomies":{"post":["category","post_tag"],"nav_menu_item":["nav_menu"]},"content":{"post":{"1874":{"title":"Seamless Connection and Collaboration Made Effortless and interactions","excerpt":"Warmly little before cousin entire men set. Blessing it ladyship on sensible judgment settling outweigh. Worse linen an of civil jokes leave offer. Parties all clothes removal.","doc_type":"wp-post","thumbnail":"https:\/\/themes.templatescoder.com\/sastra-addon\/demo-01\/wp-content\/uploads\/sites\/2\/2023\/12\/blog-06.jpg","url":"https:\/\/themes.templatescoder.com\/sastra-addon\/demo-01\/seamless-connection-and-collaboration-made-effortless-and-interactions\/","terms":[{"term_id":14,"taxonomy":"post_tag","slug":"branding"},{"term_id":9,"taxonomy":"category","slug":"business"},{"term_id":12,"taxonomy":"post_tag","slug":"finance"}]},"1872":{"title":"Satisfied Conveying Contented he Gentleman Expressing Contentment","excerpt":"The gentleman, content and satisfied, gracefully conveys his fulfillment. His demeanor reflects a state of deep contentment and overall satisfaction.","doc_type":"wp-post","thumbnail":"https:\/\/themes.templatescoder.com\/sastra-addon\/demo-01\/wp-content\/uploads\/sites\/2\/2023\/12\/blog-05.jpg","url":"https:\/\/themes.templatescoder.com\/sastra-addon\/demo-01\/satisfied-conveying-contented-he-gentleman-expressing-contentment\/","terms":[{"term_id":9,"taxonomy":"category","slug":"business"},{"term_id":13,"taxonomy":"post_tag","slug":"content"},{"term_id":12,"taxonomy":"post_tag","slug":"finance"}]},"1866":{"title":"Transformative Business Innovation with Our Cutting-Edge Solutions","excerpt":"Experience a business revolution with our cutting-edge solutions, driving innovation and propelling your enterprise into a new era of success. Embrace transformative technologies tailored to elevate and reshape the future of your business.","doc_type":"wp-post","thumbnail":"https:\/\/themes.templatescoder.com\/sastra-addon\/demo-01\/wp-content\/uploads\/sites\/2\/2023\/12\/blog-04.jpg","url":"https:\/\/themes.templatescoder.com\/sastra-addon\/demo-01\/transformative-business-innovation-with-our-cutting-edge-solutions\/","terms":[{"term_id":9,"taxonomy":"category","slug":"business"},{"term_id":10,"taxonomy":"post_tag","slug":"business"},{"term_id":11,"taxonomy":"post_tag","slug":"growth"}]},"987":{"title":"Simplify Your Digital Marketing Entrust Your Strategy to Our Expert Team","excerpt":"Simplify your digital marketing efforts with our expert team at the helm. Let us handle the intricacies, making your online presence thrive effortlessly.","doc_type":"wp-post","thumbnail":"https:\/\/themes.templatescoder.com\/sastra-addon\/demo-01\/wp-content\/uploads\/sites\/2\/2023\/12\/blog-03.jpg","url":"https:\/\/themes.templatescoder.com\/sastra-addon\/demo-01\/simplify-your-digital-marketing-entrust-your-strategy-to-our-expert-team\/","terms":[{"term_id":10,"taxonomy":"post_tag","slug":"business"},{"term_id":4,"taxonomy":"category","slug":"creative"},{"term_id":5,"taxonomy":"category","slug":"digital"},{"term_id":15,"taxonomy":"post_tag","slug":"digital"}]},"985":{"title":"Outshine Your Competitors Unleashing Proven Digital Excellence","excerpt":"Outpace competition with our proven digital solutions, designed to propel your business forward. Stay ahead in the digital race with innovative strategies that drive success and enhance your competitive edge.","doc_type":"wp-post","thumbnail":"https:\/\/themes.templatescoder.com\/sastra-addon\/demo-01\/wp-content\/uploads\/sites\/2\/2023\/12\/blog-02.jpg","url":"https:\/\/themes.templatescoder.com\/sastra-addon\/demo-01\/outshine-your-competitors-unleashing-proven-digital-excellence\/","terms":[{"term_id":16,"taxonomy":"post_tag","slug":"agency"},{"term_id":4,"taxonomy":"category","slug":"creative"},{"term_id":5,"taxonomy":"category","slug":"digital"},{"term_id":15,"taxonomy":"post_tag","slug":"digital"}]},"938":{"title":"Transform Your Business Landscape with Our Innovative Solutions","excerpt":"Elevate your business landscape with our transformative solutions, harnessing innovation to drive growth and success. Embrace cutting-edge technology that propels your organization into a new era of efficiency and competitiveness.\"","doc_type":"wp-post","thumbnail":"https:\/\/themes.templatescoder.com\/sastra-addon\/demo-01\/wp-content\/uploads\/sites\/2\/2023\/12\/blog-01.jpg","url":"https:\/\/themes.templatescoder.com\/sastra-addon\/demo-01\/transform-your-business-landscape-with-our-innovative-solutions\/","terms":[{"term_id":10,"taxonomy":"post_tag","slug":"business"},{"term_id":4,"taxonomy":"category","slug":"creative"},{"term_id":17,"taxonomy":"post_tag","slug":"creative"},{"term_id":5,"taxonomy":"category","slug":"digital"}]}},"page":{"1103":{"title":"Terms & Conditions","excerpt":"","doc_type":"wp-page","thumbnail":false,"url":"https:\/\/themes.templatescoder.com\/sastra-addon\/demo-01\/terms-conditions\/","terms":[]},"1101":{"title":"Privacy Policy","excerpt":"","doc_type":"wp-page","thumbnail":false,"url":"https:\/\/themes.templatescoder.com\/sastra-addon\/demo-01\/privacy-policy\/","terms":[]},"1099":{"title":"Blog","excerpt":"","doc_type":"wp-page","thumbnail":"https:\/\/themes.templatescoder.com\/sastra-addon\/demo-01\/wp-content\/uploads\/sites\/2\/2024\/01\/home-digital-agency-blog-08-1.jpg","url":"https:\/\/themes.templatescoder.com\/sastra-addon\/demo-01\/blog\/","terms":[]},"1097":{"title":"Contact Us","excerpt":"","doc_type":"wp-page","thumbnail":"https:\/\/themes.templatescoder.com\/sastra-addon\/demo-01\/wp-content\/uploads\/sites\/2\/2024\/01\/home-digital-agency-contact-09-1.jpg","url":"https:\/\/themes.templatescoder.com\/sastra-addon\/demo-01\/contact-us\/","terms":[]},"1095":{"title":"About Us","excerpt":"","doc_type":"wp-page","thumbnail":"https:\/\/themes.templatescoder.com\/sastra-addon\/demo-01\/wp-content\/uploads\/sites\/2\/2024\/01\/home-digital-agency-about-07-1.jpg","url":"https:\/\/themes.templatescoder.com\/sastra-addon\/demo-01\/about-us\/","terms":[]},"6":{"title":"Home","excerpt":"","doc_type":"wp-page","thumbnail":"https:\/\/themes.templatescoder.com\/sastra-addon\/demo-01\/wp-content\/uploads\/sites\/2\/2024\/01\/home-digital-agency-06-1.jpg","url":"https:\/\/themes.templatescoder.com\/sastra-addon\/demo-01\/","terms":[],"show_on_front":true}},"theme-advanced-hook":{"1969":{"title":"404 Page","excerpt":"","doc_type":"wp-post","thumbnail":false,"url":"https:\/\/themes.templatescoder.com\/sastra-addon\/demo-01\/theme-advanced-hook\/user-type_404-404-page\/","terms":[]},"1858":{"title":"Search Results","excerpt":"","doc_type":"wp-post","thumbnail":false,"url":"https:\/\/themes.templatescoder.com\/sastra-addon\/demo-01\/theme-advanced-hook\/user-type_search_result_page-search-results\/","terms":[]},"1843":{"title":"Site Archive Layout","excerpt":"","doc_type":"wp-post","thumbnail":false,"url":"https:\/\/themes.templatescoder.com\/sastra-addon\/demo-01\/theme-advanced-hook\/user-type_archive-site-archive-layout\/","terms":[]},"1584":{"title":"Single Post Layout","excerpt":"","doc_type":"wp-post","thumbnail":false,"url":"https:\/\/themes.templatescoder.com\/sastra-addon\/demo-01\/theme-advanced-hook\/user-type_single_post-single-post-layout\/","terms":[]},"1093":{"title":"Custom Footer","excerpt":"","doc_type":"wp-post","thumbnail":false,"url":"https:\/\/themes.templatescoder.com\/sastra-addon\/demo-01\/theme-advanced-hook\/user-type_footer-custom-footer\/","terms":[]},"13":{"title":"Custom Header","excerpt":"","doc_type":"wp-post","thumbnail":false,"url":"https:\/\/themes.templatescoder.com\/sastra-addon\/demo-01\/theme-advanced-hook\/user-type_header-custom-header\/","terms":[]}},"tmpcoder_mega_menu":[]},"wp-content":{"post":[],"page":[],"nav_menu_item":["473","474","475","476","21","1105","1106","1107","1108","1109","1110","1111","1112","1113","1114","1115","1116","1117","1118","1119"],"elementor_library":[],"theme-advanced-hook":[],"tmpcoder_mega_menu":[]},"custom-post-type-title":{"post":{"name":"post","label":"Posts"},"page":{"name":"page","label":"Pages"},"elementor_library":{"name":"elementor_library","label":"My Templates"},"theme-advanced-hook":{"name":"theme-advanced-hook","label":"Site Builder"},"tmpcoder_mega_menu":{"name":"tmpcoder_mega_menu","label":"Spexo Mega Menu"}}},"1":{"content":[],"settings":{"template":"default","system_colors":[{"_id":"primary","title":"Primary","color":"#6EC1E4"},{"_id":"secondary","title":"Secondary","color":"#54595F"},{"_id":"text","title":"Text","color":"#7A7A7A"},{"_id":"accent","title":"Accent","color":"#61CE70"}],"custom_colors":[],"system_typography":[{"_id":"primary","title":"Primary","typography_font_family":"Roboto","typography_font_weight":"600"},{"_id":"secondary","title":"Secondary","typography_font_family":"Roboto Slab","typography_font_weight":"400"},{"_id":"text","title":"Text","typography_font_family":"Roboto","typography_font_weight":"400"},{"_id":"accent","title":"Accent","typography_font_family":"Roboto","typography_font_weight":"500"}],"custom_typography":[],"default_generic_fonts":"Sans-serif","container_width":{"unit":"px","size":1400,"sizes":[]},"space_between_widgets":{"column":"15","row":"15","isLinked":true,"unit":"px","size":15},"page_title_selector":"h1.entry-title","viewport_md":768,"viewport_lg":1025,"typography_enable_styleguide_preview":"yes","activeItemIndex":1,"colors_enable_styleguide_preview":"yes"},"metadata":[]},"elementor_disable_color_schemes":"yes","elementor_disable_typography_schemes":"yes","elementor_experiment-e_optimized_css_loading":"inactive"}

@@ -1,0 +1,445 @@
+[29-Mar-2026 08:49:28 UTC] PHP Fatal error:  Uncaught Error: Call to a member function import_all_categories_and_tags() on array in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php:50
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra_Site_Importer->task()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(181): WP_Background_Process->handle()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->maybe_handle()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(522): WP_Hook->do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-admin/admin-ajax.php(192): do_action()
+#6 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra-site-importer.php on line 50
+[29-Mar-2026 08:59:55 UTC] WordPress database error Table 'itao_e_events' already exists for query CREATE TABLE `itao_e_events` (
+			id bigint(20) unsigned auto_increment primary key,
+			event_data text null,
+			created_at datetime not null
+		) DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_520_ci; made by require_once('wp-load.php'), require_once('wp-config.php'), require_once('wp-settings.php'), do_action('init'), WP_Hook->do_action, WP_Hook->apply_filters, Elementor\Plugin->init, Elementor\Plugin->init_components, Elementor\Core\Admin\Admin->__construct, Elementor\Plugin->init_common, Elementor\Core\Common\App->init_components, Elementor\Core\Common\Modules\EventTracker\Module->__construct, Elementor\Core\Common\Modules\EventTracker\DB->__construct, Elementor\Core\Common\Modules\EventTracker\DB->create_table
+[29-Mar-2026 08:59:55 UTC] WordPress database error Duplicate key name 'created_at_index' for query ALTER TABLE itao_e_events
+    		ADD INDEX `created_at_index` (`created_at`)
+		 made by require_once('wp-load.php'), require_once('wp-config.php'), require_once('wp-settings.php'), do_action('init'), WP_Hook->do_action, WP_Hook->apply_filters, Elementor\Plugin->init, Elementor\Plugin->init_components, Elementor\Core\Admin\Admin->__construct, Elementor\Plugin->init_common, Elementor\Core\Common\App->init_components, Elementor\Core\Common\Modules\EventTracker\Module->__construct, Elementor\Core\Common\Modules\EventTracker\DB->__construct, Elementor\Core\Common\Modules\EventTracker\DB->add_indexes
+[29-Mar-2026 09:00:14 UTC] Array
+(
+    [itao_latepoint_customer_otp_codes] => Created table itao_latepoint_customer_otp_codes
+)
+
+[29-Mar-2026 09:00:14 UTC] Array
+(
+    [itao_latepoint_recurrences] => Created table itao_latepoint_recurrences
+)
+
+[29-Mar-2026 09:00:14 UTC] Array
+(
+    [itao_latepoint_steps] => Created table itao_latepoint_steps
+)
+
+[29-Mar-2026 09:00:14 UTC] Array
+(
+    [itao_latepoint_carts] => Created table itao_latepoint_carts
+)
+
+[29-Mar-2026 09:00:14 UTC] Array
+(
+    [itao_latepoint_cart_items] => Created table itao_latepoint_cart_items
+)
+
+[29-Mar-2026 09:00:14 UTC] Array
+(
+    [itao_latepoint_orders] => Created table itao_latepoint_orders
+)
+
+[29-Mar-2026 09:00:14 UTC] Array
+(
+    [itao_latepoint_order_items] => Created table itao_latepoint_order_items
+)
+
+[29-Mar-2026 09:00:14 UTC] Array
+(
+    [itao_latepoint_order_intents] => Created table itao_latepoint_order_intents
+)
+
+[29-Mar-2026 09:00:14 UTC] Array
+(
+    [itao_latepoint_order_invoices] => Created table itao_latepoint_order_invoices
+)
+
+[29-Mar-2026 09:00:14 UTC] Array
+(
+    [itao_latepoint_payment_requests] => Created table itao_latepoint_payment_requests
+)
+
+[29-Mar-2026 09:00:14 UTC] Array
+(
+    [itao_latepoint_process_jobs] => Created table itao_latepoint_process_jobs
+)
+
+[29-Mar-2026 09:00:14 UTC] Array
+(
+    [itao_latepoint_sessions] => Created table itao_latepoint_sessions
+)
+
+[29-Mar-2026 09:00:14 UTC] Array
+(
+    [itao_latepoint_bookings] => Created table itao_latepoint_bookings
+)
+
+[29-Mar-2026 09:00:14 UTC] Array
+(
+    [itao_latepoint_blocked_periods] => Created table itao_latepoint_blocked_periods
+)
+
+[29-Mar-2026 09:00:14 UTC] Array
+(
+    [itao_latepoint_cart_meta] => Created table itao_latepoint_cart_meta
+)
+
+[29-Mar-2026 09:00:14 UTC] Array
+(
+    [itao_latepoint_order_meta] => Created table itao_latepoint_order_meta
+)
+
+[29-Mar-2026 09:00:14 UTC] Array
+(
+    [itao_latepoint_booking_meta] => Created table itao_latepoint_booking_meta
+)
+
+[29-Mar-2026 09:00:14 UTC] Array
+(
+    [itao_latepoint_processes] => Created table itao_latepoint_processes
+)
+
+[29-Mar-2026 09:00:14 UTC] Array
+(
+    [itao_latepoint_service_meta] => Created table itao_latepoint_service_meta
+)
+
+[29-Mar-2026 09:00:14 UTC] Array
+(
+    [itao_latepoint_customer_meta] => Created table itao_latepoint_customer_meta
+)
+
+[29-Mar-2026 09:00:14 UTC] Array
+(
+    [itao_latepoint_agent_meta] => Created table itao_latepoint_agent_meta
+)
+
+[29-Mar-2026 09:00:14 UTC] Array
+(
+    [itao_latepoint_bundle_meta] => Created table itao_latepoint_bundle_meta
+)
+
+[29-Mar-2026 09:00:14 UTC] Array
+(
+    [itao_latepoint_settings] => Created table itao_latepoint_settings
+)
+
+[29-Mar-2026 09:00:15 UTC] Array
+(
+    [itao_latepoint_locations] => Created table itao_latepoint_locations
+)
+
+[29-Mar-2026 09:00:15 UTC] Array
+(
+    [itao_latepoint_location_categories] => Created table itao_latepoint_location_categories
+)
+
+[29-Mar-2026 09:00:15 UTC] Array
+(
+    [itao_latepoint_bundles] => Created table itao_latepoint_bundles
+)
+
+[29-Mar-2026 09:00:15 UTC] Array
+(
+    [itao_latepoint_bundles_services] => Created table itao_latepoint_bundles_services
+)
+
+[29-Mar-2026 09:00:15 UTC] Array
+(
+    [itao_latepoint_services] => Created table itao_latepoint_services
+)
+
+[29-Mar-2026 09:00:15 UTC] Array
+(
+    [itao_latepoint_agents] => Created table itao_latepoint_agents
+)
+
+[29-Mar-2026 09:00:15 UTC] Array
+(
+    [itao_latepoint_step_settings] => Created table itao_latepoint_step_settings
+)
+
+[29-Mar-2026 09:00:15 UTC] Array
+(
+    [itao_latepoint_customers] => Created table itao_latepoint_customers
+)
+
+[29-Mar-2026 09:00:15 UTC] Array
+(
+    [itao_latepoint_service_categories] => Created table itao_latepoint_service_categories
+)
+
+[29-Mar-2026 09:00:15 UTC] Array
+(
+    [itao_latepoint_custom_prices] => Created table itao_latepoint_custom_prices
+)
+
+[29-Mar-2026 09:00:15 UTC] Array
+(
+    [itao_latepoint_work_periods] => Created table itao_latepoint_work_periods
+)
+
+[29-Mar-2026 09:00:15 UTC] Array
+(
+    [itao_latepoint_agents_services] => Created table itao_latepoint_agents_services
+)
+
+[29-Mar-2026 09:00:15 UTC] Array
+(
+    [itao_latepoint_activities] => Created table itao_latepoint_activities
+)
+
+[29-Mar-2026 09:00:15 UTC] Array
+(
+    [itao_latepoint_transaction_intents] => Created table itao_latepoint_transaction_intents
+)
+
+[29-Mar-2026 09:00:15 UTC] Array
+(
+    [itao_latepoint_transactions] => Created table itao_latepoint_transactions
+)
+
+[29-Mar-2026 09:00:15 UTC] Array
+(
+    [itao_latepoint_transaction_refunds] => Created table itao_latepoint_transaction_refunds
+)
+
+[29-Mar-2026 09:00:15 UTC] Array
+(
+    [itao_latepoint_customer_otp_codes.attempts] => Changed type of itao_latepoint_customer_otp_codes.attempts from int(11) to INT
+)
+
+[29-Mar-2026 09:00:15 UTC] Array
+(
+)
+
+[29-Mar-2026 09:00:15 UTC] Array
+(
+    [itao_latepoint_steps.id] => Changed type of itao_latepoint_steps.id from bigint(20) unsigned to BIGINT UNSIGNED
+    [itao_latepoint_steps.use_custom_image] => Changed type of itao_latepoint_steps.use_custom_image from tinyint(1) to boolean
+)
+
+[29-Mar-2026 09:00:15 UTC] Array
+(
+    [itao_latepoint_carts.id] => Changed type of itao_latepoint_carts.id from bigint(20) unsigned to BIGINT UNSIGNED
+)
+
+[29-Mar-2026 09:00:15 UTC] Array
+(
+    [itao_latepoint_cart_items.id] => Changed type of itao_latepoint_cart_items.id from bigint(20) unsigned to BIGINT UNSIGNED
+)
+
+[29-Mar-2026 09:00:16 UTC] Array
+(
+    [itao_latepoint_orders.id] => Changed type of itao_latepoint_orders.id from bigint(20) unsigned to BIGINT UNSIGNED
+)
+
+[29-Mar-2026 09:00:16 UTC] Array
+(
+    [itao_latepoint_order_items.id] => Changed type of itao_latepoint_order_items.id from bigint(20) unsigned to BIGINT UNSIGNED
+)
+
+[29-Mar-2026 09:00:16 UTC] Array
+(
+    [itao_latepoint_order_intents.id] => Changed type of itao_latepoint_order_intents.id from bigint(20) unsigned to BIGINT UNSIGNED
+)
+
+[29-Mar-2026 09:00:16 UTC] Array
+(
+    [itao_latepoint_order_invoices.id] => Changed type of itao_latepoint_order_invoices.id from bigint(20) unsigned to BIGINT UNSIGNED
+)
+
+[29-Mar-2026 09:00:16 UTC] Array
+(
+    [itao_latepoint_payment_requests.id] => Changed type of itao_latepoint_payment_requests.id from bigint(20) unsigned to BIGINT UNSIGNED
+)
+
+[29-Mar-2026 09:00:16 UTC] Array
+(
+    [itao_latepoint_process_jobs.id] => Changed type of itao_latepoint_process_jobs.id from bigint(20) unsigned to BIGINT UNSIGNED
+)
+
+[29-Mar-2026 09:00:16 UTC] Array
+(
+    [itao_latepoint_sessions.id] => Changed type of itao_latepoint_sessions.id from bigint(20) unsigned to BIGINT UNSIGNED
+    [itao_latepoint_sessions.expiration] => Changed type of itao_latepoint_sessions.expiration from bigint(20) unsigned to BIGINT UNSIGNED
+)
+
+[29-Mar-2026 09:00:16 UTC] Array
+(
+)
+
+[29-Mar-2026 09:00:16 UTC] Array
+(
+)
+
+[29-Mar-2026 09:00:16 UTC] Array
+(
+)
+
+[29-Mar-2026 09:00:16 UTC] Array
+(
+)
+
+[29-Mar-2026 09:00:16 UTC] Array
+(
+)
+
+[29-Mar-2026 09:00:16 UTC] Array
+(
+)
+
+[29-Mar-2026 09:00:16 UTC] Array
+(
+)
+
+[29-Mar-2026 09:00:16 UTC] Array
+(
+)
+
+[29-Mar-2026 09:00:16 UTC] Array
+(
+)
+
+[29-Mar-2026 09:00:16 UTC] Array
+(
+)
+
+[29-Mar-2026 09:00:16 UTC] Array
+(
+)
+
+[29-Mar-2026 09:00:16 UTC] Array
+(
+)
+
+[29-Mar-2026 09:00:16 UTC] Array
+(
+)
+
+[29-Mar-2026 09:00:16 UTC] Array
+(
+)
+
+[29-Mar-2026 09:00:16 UTC] Array
+(
+)
+
+[29-Mar-2026 09:00:16 UTC] Array
+(
+    [itao_latepoint_services.is_price_variable] => Changed type of itao_latepoint_services.is_price_variable from tinyint(1) to boolean
+    [itao_latepoint_services.is_deposit_required] => Changed type of itao_latepoint_services.is_deposit_required from tinyint(1) to boolean
+)
+
+[29-Mar-2026 09:00:16 UTC] Array
+(
+    [itao_latepoint_agents.custom_hours] => Changed type of itao_latepoint_agents.custom_hours from tinyint(1) to boolean
+)
+
+[29-Mar-2026 09:00:16 UTC] Array
+(
+)
+
+[29-Mar-2026 09:00:16 UTC] Array
+(
+    [itao_latepoint_customers.is_guest] => Changed type of itao_latepoint_customers.is_guest from tinyint(1) to boolean
+)
+
+[29-Mar-2026 09:00:16 UTC] Array
+(
+)
+
+[29-Mar-2026 09:00:16 UTC] Array
+(
+    [itao_latepoint_custom_prices.is_price_variable] => Changed type of itao_latepoint_custom_prices.is_price_variable from tinyint(1) to boolean
+    [itao_latepoint_custom_prices.is_deposit_required] => Changed type of itao_latepoint_custom_prices.is_deposit_required from tinyint(1) to boolean
+)
+
+[29-Mar-2026 09:00:16 UTC] Array
+(
+)
+
+[29-Mar-2026 09:00:16 UTC] Array
+(
+    [itao_latepoint_agents_services.is_custom_hours] => Changed type of itao_latepoint_agents_services.is_custom_hours from tinyint(1) to BOOLEAN
+    [itao_latepoint_agents_services.is_custom_price] => Changed type of itao_latepoint_agents_services.is_custom_price from tinyint(1) to BOOLEAN
+    [itao_latepoint_agents_services.is_custom_duration] => Changed type of itao_latepoint_agents_services.is_custom_duration from tinyint(1) to BOOLEAN
+)
+
+[29-Mar-2026 09:00:16 UTC] Array
+(
+)
+
+[29-Mar-2026 09:00:16 UTC] Array
+(
+    [itao_latepoint_transaction_intents.id] => Changed type of itao_latepoint_transaction_intents.id from bigint(20) unsigned to BIGINT UNSIGNED
+)
+
+[29-Mar-2026 09:00:16 UTC] Array
+(
+)
+
+[29-Mar-2026 09:00:16 UTC] Array
+(
+)
+
+[29-Mar-2026 09:00:47 UTC] PHP Fatal error:  Uncaught TypeError: method_exists(): Argument #1 ($object_or_class) must be of type object|string, array given in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php:39
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php(39): method_exists()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(321): WP_Background_Process_Astra->task()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process.php(181): WP_Background_Process->handle()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): WP_Background_Process->maybe_handle()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(522): WP_Hook->do_action()
+#6 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-admin/admin-ajax.php(192): do_action()
+#7 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/starter-templates-importer/importer/helpers/wp-background-process-astra.php on line 39
+[09-Apr-2026 00:39:19 UTC] PHP Warning:  Undefined array key "deactivated_plugin" in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/sastra-essential-addons-for-elementor/inc/admin/feedback.php on line 62
+[09-Apr-2026 00:39:19 UTC] PHP Warning:  Undefined array key "uninstall_details" in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/sastra-essential-addons-for-elementor/inc/admin/feedback.php on line 62
+[09-Apr-2026 00:53:27 UTC] PHP Fatal error:  Uncaught Error: Class "Elementor\Modules\AtomicWidgets\Styles\CacheValidity\Cache_Validity" not found in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/elementor/modules/components/styles/component-styles.php:71
+Stack trace:
+#0 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/elementor/modules/components/styles/component-styles.php(25): Elementor\Modules\Components\Styles\Component_Styles->invalidate_cache()
+#1 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): Elementor\Modules\Components\Styles\Component_Styles->{closure:Elementor\Modules\Components\Styles\Component_Styles::register_hooks():25}()
+#2 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#3 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(522): WP_Hook->do_action()
+#4 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/elementor/core/files/manager.php(130): do_action()
+#5 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/elementor/modules/element-cache/module.php(157): Elementor\Core\Files\Manager->clear_cache()
+#6 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(343): Elementor\Modules\ElementCache\Module->clear_cache()
+#7 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#8 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(522): WP_Hook->do_action()
+#9 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-admin/includes/class-wp-upgrader.php(987): do_action()
+#10 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-admin/includes/class-plugin-upgrader.php(224): WP_Upgrader->run()
+#11 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/elementor/includes/rollback.php(174): Plugin_Upgrader->upgrade()
+#12 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/elementor/includes/rollback.php(197): Elementor\Rollback->upgrade()
+#13 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/elementor/includes/settings/tools.php(192): Elementor\Rollback->run()
+#14 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(341): Elementor\Tools->post_elementor_rollback()
+#15 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#16 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-includes/plugin.php(522): WP_Hook->do_action()
+#17 /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-admin/admin-post.php(82): do_action()
+#18 {main}
+  thrown in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/elementor/modules/components/styles/component-styles.php on line 71
+[09-Apr-2026 01:32:30 UTC] PHP Warning:  Undefined array key "deactivated_plugin" in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/sastra-essential-addons-for-elementor/inc/admin/feedback.php on line 62
+[09-Apr-2026 01:32:30 UTC] PHP Warning:  Undefined array key "uninstall_details" in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/sastra-essential-addons-for-elementor/inc/admin/feedback.php on line 62
+[09-Apr-2026 01:39:20 UTC] PHP Warning:  Constant ST_ERROR_FATALS already defined in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/ai-builder/inc/classes/importer/class-ai-builder-error-handler.php on line 16
+[09-Apr-2026 01:39:51 UTC] PHP Warning:  Constant ST_ERROR_FATALS already defined in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/ai-builder/inc/classes/importer/class-ai-builder-error-handler.php on line 16
+[09-Apr-2026 01:40:03 UTC] PHP Warning:  Constant ST_ERROR_FATALS already defined in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/ai-builder/inc/classes/importer/class-ai-builder-error-handler.php on line 16
+[09-Apr-2026 01:40:14 UTC] PHP Warning:  Constant ST_ERROR_FATALS already defined in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/ai-builder/inc/classes/importer/class-ai-builder-error-handler.php on line 16
+[09-Apr-2026 01:40:14 UTC] PHP Warning:  Constant ST_ERROR_FATALS already defined in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/ai-builder/inc/classes/importer/class-ai-builder-error-handler.php on line 16
+[09-Apr-2026 01:40:19 UTC] PHP Warning:  Constant ST_ERROR_FATALS already defined in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/ai-builder/inc/classes/importer/class-ai-builder-error-handler.php on line 16
+[09-Apr-2026 01:40:22 UTC] PHP Warning:  Constant ST_ERROR_FATALS already defined in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/ai-builder/inc/classes/importer/class-ai-builder-error-handler.php on line 16
+[09-Apr-2026 01:40:40 UTC] PHP Warning:  Constant ST_ERROR_FATALS already defined in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/ai-builder/inc/classes/importer/class-ai-builder-error-handler.php on line 16
+[09-Apr-2026 01:40:49 UTC] PHP Warning:  Constant ST_ERROR_FATALS already defined in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/ai-builder/inc/classes/importer/class-ai-builder-error-handler.php on line 16
+[09-Apr-2026 01:40:54 UTC] PHP Warning:  Constant ST_ERROR_FATALS already defined in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/ai-builder/inc/classes/importer/class-ai-builder-error-handler.php on line 16
+[09-Apr-2026 01:40:54 UTC] PHP Warning:  Constant ST_ERROR_FATALS already defined in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/ai-builder/inc/classes/importer/class-ai-builder-error-handler.php on line 16
+[09-Apr-2026 01:40:54 UTC] PHP Warning:  Constant ST_ERROR_FATALS already defined in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/astra-sites/inc/lib/ai-builder/inc/classes/importer/class-ai-builder-error-handler.php on line 16
+[03-May-2026 16:01:42 UTC] PHP Warning:  Trying to access array offset on false in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/seo-by-rank-math/includes/admin/importers/class-yoast.php on line 100
+[03-May-2026 16:01:42 UTC] PHP Warning:  Trying to access array offset on false in /home/i5nvlg7tyixs/public_html/cssofttech.in/wp-content/plugins/seo-by-rank-math/includes/admin/importers/class-yoast.php on line 100
+[06-May-2026 02:58:31 UTC] WordPress database error Table 'i10741829_tcwt1.itao_rank_math_analytics_objects' doesn't exist for query DELETE FROM itao_rank_math_analytics_objects WHERE object_type = 'post' AND object_id = 3087 made by wp_dashboard, do_meta_boxes, wp_dashboard_quick_press, get_default_post_to_edit, wp_insert_post, do_action('save_post'), WP_Hook->do_action, WP_Hook->apply_filters, RankMath\Analytics\Watcher->update_post_info, RankMath\Admin\Database\Query_Builder->delete, RankMath\Admin\Database\Query_Builder->query, RankMath\Admin\Database\Query_Builder->run
+[29-Jul-2026 15:17:35 UTC] WordPress database error Table 'i10741829_tcwt1.itao_rank_math_analytics_objects' doesn't exist for query DELETE FROM itao_rank_math_analytics_objects WHERE object_type = 'post' AND object_id = 3088 made by wp_dashboard, do_meta_boxes, wp_dashboard_quick_press, get_default_post_to_edit, wp_insert_post, do_action('save_post'), WP_Hook->do_action, WP_Hook->apply_filters, RankMath\Analytics\Watcher->update_post_info, RankMath\Admin\Database\Query_Builder->delete, RankMath\Admin\Database\Query_Builder->query, RankMath\Admin\Database\Query_Builder->run
